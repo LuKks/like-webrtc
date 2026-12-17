@@ -17,8 +17,8 @@ const ICE_SERVERS = [
   { urls: 'stun:turn.leet.qd.je:3478' },
   { urls: 'stun:stun.l.google.com:19302' },
   { urls: 'stun:stun.cloudflare.com:3478' },
-  { urls: 'turn:turn.leet.ar:3478?transport=udp', username: 'us3rn4m3', credential: 'p4$$w0rd' },
-  { urls: 'turn:turn.leet.ar:3478?transport=tcp', username: 'us3rn4m3', credential: 'p4$$w0rd' }
+  { urls: 'turn:turn.leet.qd.je:3478?transport=udp', username: 'us3rn4m3', credential: 'p4$$w0rd' },
+  { urls: 'turn:turn.leet.qd.je:3478?transport=tcp', username: 'us3rn4m3', credential: 'p4$$w0rd' }
 ]
 
 module.exports = class WebRTC {

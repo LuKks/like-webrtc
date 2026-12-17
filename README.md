@@ -21,7 +21,7 @@ npm i like-webrtc
 - **WebRTC API.** Use data channels, audio/video tracks and transceivers.
 - **Ready to use.** Signaling, STUN and TURN configured by default.
 
-Live demo: https://web.leet.ar (P2P Discord clone built in 48 hours)
+Live demo: https://web.leet.qd.je (P2P Discord clone built in 48 hours)
 
 Need support with WebRTC? Open a GitHub issue :)
 
@@ -124,7 +124,7 @@ await server.join('random-swarm')
 
 Single signaling server:
 
-- `wss://party.leet.ar:41337`
+- `wss://party.leet.qd.je:41337`
 
 It's a WebSocket server with a RPC protocol.
 
@@ -137,14 +137,14 @@ It's a WebSocket server with a RPC protocol.
 
 3 STUN servers:
 
-- `stun:turn.leet.ar:3478`
+- `stun:turn.leet.qd.je:3478`
 - `stun:stun.l.google.com:19302`
 - `stun:stun.cloudflare.com:3478`
 
 1 TURN server with multiple transports:
 
-- `turn:turn.leet.ar:3478?transport=udp`
-- `turn:turn.leet.ar:3478?transport=tcp`
+- `turn:turn.leet.qd.je:3478?transport=udp`
+- `turn:turn.leet.qd.je:3478?transport=tcp`
 
 ## API
 
@@ -156,7 +156,7 @@ Options:
 
 ```js
 {
-  signaling, // Defaults to 'wss://party.leet.ar:41337'.
+  signaling, // Defaults to 'wss://party.leet.qd.je:41337'.
   keyPair, // Defaults to a key pair generated from seed or random bytes.
   seed, // Seed used to generate the key pair.
   iceServers, // Defaults to the package's STUN and TURN servers.
