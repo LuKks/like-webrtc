@@ -14,7 +14,7 @@ const Server = require('./server.js')
 const Client = require('./client.js')
 
 const ICE_SERVERS = [
-  { urls: 'stun:turn.leet.ar:3478' },
+  { urls: 'stun:turn.leet.qd.je:3478' },
   { urls: 'stun:stun.l.google.com:19302' },
   { urls: 'stun:stun.cloudflare.com:3478' },
   { urls: 'turn:turn.leet.ar:3478?transport=udp', username: 'us3rn4m3', credential: 'p4$$w0rd' },
@@ -45,7 +45,7 @@ module.exports = class WebRTC {
 
     this.keyPair = opts.keyPair || WebRTC.keyPair(opts.seed || crypto.randomBytes(32))
 
-    this.signaling = opts.signaling || 'wss://party.leet.ar:41337'
+    this.signaling = opts.signaling || 'wss://party.leet.qd.je:41337'
 
     this.iceServers = opts.iceServers || ICE_SERVERS
     this.iceTransportPolicy = opts.iceTransportPolicy || 'all'
